@@ -3,7 +3,7 @@
 Use a fresh checkout with Git, [elan](https://lean-lang.org/install/), and Python 3.10 or later. The [toolchain](../lean-toolchain) selects Lean 4.24.0 and the [manifest](../lake-manifest.json) pins the dependencies. Fetching Mathlib and its cache requires network access. All Python checks use the standard library.
 
 ~~~sh
-git clone --branch v1.0.0 https://github.com/StarChaserX/arithmetic-tensor-extraction.git
+git clone --branch v1.0.1 https://github.com/StarChaserX/arithmetic-tensor-extraction.git
 cd arithmetic-tensor-extraction
 lake exe cache get
 lake build

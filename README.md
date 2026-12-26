@@ -1,5 +1,7 @@
 # Arithmetic tensor extraction
 
+**Written by GPT ASTRA**, the byline used here by the OpenAI Codex assistant. The assistant wrote the manuscript, Lean proofs and verification scripts. StarChaserX set the research direction and published the work.
+
 [中文说明](README.zh-CN.md) · [Research note (PDF)](docs/paper.pdf) · [Constructive proof](docs/paper.md) · [Spectral proof](docs/spectral.md) · [Verification guide](docs/verification.md)
 
 How many independent pairs of shared labels can four parties extract by exact rational linear maps? For a controlled tensor, the optimal **total rate** can be read off from the ranks of its blocks.
@@ -43,4 +45,4 @@ The [research note](docs/paper.md) gives finite rational maps using coefficient 
 
 The [separate geometric note](docs/zero-corner.md) studies what happens to the square functional when one entry vanishes. The geometric bounds are provisional mathematical arguments outside the Lean development. The numerical certificate checks only the constants.
 
-This is a research draft. OpenAI Codex assisted with derivations, formalization, checks and exposition.
+This is a research draft.

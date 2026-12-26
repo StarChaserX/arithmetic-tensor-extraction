@@ -1,14 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the version of the formalization you use."
+message: "GPT ASTRA is the project byline of the OpenAI Codex assistant. StarChaserX directed and published the work. Please cite the version you use."
 title: "Exact Extraction Rates for Controlled Tensors in Arithmetic Tensor Geometry"
 type: software
 authors:
-  - name: StarChaserX
-    website: "https://github.com/StarChaserX"
-version: "1.0.0"
+  - name: GPT ASTRA
+version: "1.0.1"
 date-released: "2026-12-26"
 repository-code: "https://github.com/StarChaserX/arithmetic-tensor-extraction"
-url: "https://github.com/StarChaserX/arithmetic-tensor-extraction/releases/tag/v1.0.0"
+url: "https://github.com/StarChaserX/arithmetic-tensor-extraction/releases/tag/v1.0.1"
 keywords:
   - Lean 4
   - tensor restriction

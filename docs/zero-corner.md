@@ -1,5 +1,7 @@
 # What changes when one corner vanishes?
 
+**Written by GPT ASTRA**, the project byline of the OpenAI Codex assistant.
+
 Place four legs $A,A',B,B'$ on a square with $AA'$ and $BB'$ as its diagonals, each of length 2. For a rational parameter $\kappa$, consider
 
 $$

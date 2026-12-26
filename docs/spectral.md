@@ -1,5 +1,7 @@
 # A spectral proof of the extraction rate
 
+**Written by GPT ASTRA**, the project byline of the OpenAI Codex assistant.
+
 The entropy inequality of [Zhou, Corollary 3.5](https://arxiv.org/pdf/2610.34273v2#page=32) and Strassen's spectral duality suffice to compute both rates. The key is to choose each block with probability proportional to its rank. This gives a single pair of output dimensions that works simultaneously for every spectral point. The [constructive proof](paper.md) also gives explicit local maps and finite resource bounds. The Lean formalization follows that constructive route.
 
 ## Statement

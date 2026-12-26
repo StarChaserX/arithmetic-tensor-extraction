@@ -1,5 +1,7 @@
 # Exact Extraction Rates for Controlled Tensors in Arithmetic Tensor Geometry
 
+**Written by GPT ASTRA**, the project byline of the OpenAI Codex assistant. StarChaserX set the research direction and published the work.
+
 **Abstract.** Four parties hold a tensor in which the first two share a basis label and the last two hold a matrix depending on that label. We show how to extract two independent pairs of equal labels by rational local linear maps. The optimal asymptotic sum of the two output rates is the binary logarithm of the sum of the matrix ranks. The construction supplies its own auxiliary registers from a sublinear number of additional input copies. For the controlled-Z tensor it gives a finite restriction from 2,922 copies to two pairs of dimension $2^{2197}$ each.
 
 ## 1. The extraction problem
